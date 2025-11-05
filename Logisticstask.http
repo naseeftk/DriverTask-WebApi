@@ -1,0 +1,6 @@
+@Logisticstask_HostAddress = http://localhost:5003
+
+GET {{Logisticstask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
